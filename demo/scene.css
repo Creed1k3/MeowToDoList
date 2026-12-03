@@ -1,0 +1,33 @@
+:is(.meow-demo, .meow-demo .ss-stage) {
+  --ss-well: #f3e8e7;
+  --ss-text: #715e65;
+  --ss-text-strong: #32262b;
+  --ss-line: #f0e2e4;
+  color: #32262b;
+}
+.meow-demo .ss-stage { overflow: hidden; background: #f3e8e7; border-radius: 14px; }
+.demo-window { position: absolute; inset: 20px 20px -36px; background: #fcf8f6; }
+.demo-window .ss-window__lights { display: none; }
+.demo-list { padding: 18px 22px; background: #fcf8f6; }
+.demo-day { font-size: 28px; font-weight: 750; letter-spacing: -.05em; margin-bottom: 12px; }
+.demo-task { display: flex; align-items: flex-start; gap: 12px; padding: 12px; line-height: 1.35; border-radius: 12px; background: #fffdfc; }
+.demo-task strong { font-size: 15px; font-weight: 700; }
+.demo-check { flex: 0 0 16px; height: 16px; margin-top: 2px; border: 1px solid #a48b95; border-radius: 5px; }
+.demo-status { display: flex; align-items: center; gap: 9px; margin-top: 6px; font-size: 12px; color: #715e65; opacity: 0; transform: translateY(3px); transition: opacity .24s, transform .24s; }
+.demo-status[data-saved=true] { opacity: 1; transform: translateY(0); }
+.demo-time { font-weight: 750; color: #913e5b; }
+.demo-dim { position: absolute; inset: 0; background: #301b2b30; opacity: 0; transition: opacity .22s; pointer-events: none; }
+.demo-dim[data-open=true] { opacity: 1; }
+.demo-editor { position: absolute; z-index: 1; inset: 61px 24px auto; max-width: 325px; margin-inline: auto; padding: 16px; border-radius: 16px; background: #fffdfc; box-shadow: 0 10px 24px #46303b29; opacity: 0; transform: translateY(7px); visibility: hidden; transition: opacity .22s, transform .22s, visibility 0s .22s; }
+.demo-editor[data-open=true] { opacity: 1; transform: translateY(0); visibility: visible; transition-delay: 0s; }
+.demo-editor-title { font-size: 17px; font-weight: 750; }
+.demo-editor p { margin: 5px 0 13px; font-size: 13px; color: #715e65; }
+.demo-fields { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; font-size: 13px; }
+.demo-field { display: grid; gap: 4px; flex: 1; }
+.demo-input, .demo-save { padding: 9px 12px; border-radius: 8px; }
+.demo-input { background: #f7efed; font-variant-numeric: tabular-nums; }
+.demo-save { background: #913e5b; color: #fffafa; font-weight: 650; }
+.demo-editor, .demo-status { will-change: transform; }
+.meow-demo [data-layout=compact] .demo-window { inset-inline: 16px; top: 16px; }
+.meow-demo [data-layout=compact] .demo-list { padding-inline: 12px; }
+.meow-demo [data-layout=compact] .demo-editor { inset-inline: 24px; }
